@@ -1,16 +1,21 @@
 {
   "name": "project",
+  "type": "module",
   "dependencies": {
     "groq-sdk": "^1.1.1",
     "openai": "^4.14.2"
   },
   "devDependencies": {
-    "vite": "latest"
+    "@cloudflare/vite-plugin": "^1.30.1",
+    "vite": "latest",
+    "wrangler": "^4.77.0"
   },
   "scripts": {
     "start": "vite",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "preview:deploy": "npm run build && wrangler dev"
   }
 }
